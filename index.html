@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>やさしいヨガのすすめ～忙しいあなたに～</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        .panel-card {
+            display: flex;
+            flex-direction: column;
+            background-color: #FFFFFF;
+            border-radius: 25px;
+            overflow: hidden;
+            border: 1px solid rgba(123, 31, 162, 0.1);
+            position: relative;
+        }
+        .img-wrapper {
+            width: 100%;
+            height: 220px; /* ポーズパネルの高さ */
+            background-color: #FFFDF9;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+            padding: 10px;
+        }
+        .pose-panel-img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain; /* 画像がはみ出さずに綺麗に収まる設定 */
+        }
+        .pose-info {
+            padding: 20px;
+        }
+        .pose-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 10px;
+        }
+        .pose-num {
+            background-color: #E0F2F1;
+            color: #00796B;
+            font-weight: bold;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.9rem;
+            flex-shrink: 0;
+        }
+        .pose-info h3 {
+            margin: 0;
+            font-size: 1.1rem;
+            color: #4A6B53;
+        }
+        .pose-info p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: #5A534E;
+            line-height: 1.6;
+        }
+        /* スタイリッシュな見出しフォント */
+        h1, h2, h3 {
+            font-family: 'Noto Serif JP', serif;
+        }
+        h2 {
+            font-size: 1.8rem;
+            color: var(--accent-teal);
+            margin-bottom: 30px;
+            position: relative;
+            padding-bottom: 12px;
+            text-align: center;
+        }
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--accent-teal), #C8E6C9);
+            border-radius: 4px;
+        }
+        p {
+            margin-bottom: 18px;
+        }
+        /* 共通のスタイリッシュなパネルデザイン */
+        .panel-card {
+            background-color: #FFFFFF;
+            border-radius: 25px;
+            padding: 40px;
+            margin-bottom: 50px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            border: 1px solid rgba(230, 210, 200, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+        .panel-card::before {
+            content: '';
+            position: absolute;
+            top: -10px;
+            left: -10px;
+            width: 50px;
+            height: 50px;
+            background-color: rgba(255, 230, 230, 0.5);
+            border-radius: 50%;
+            z-index: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <h1>やさしいヨガのすすめ</h1>
+            <p class="subtitle">～忙しいあなたに～</p>
+            <div class="header-illust-container">
+                <img src="image_7.png" alt="やさしいヨガのポーズまとめイラスト" class="header-illust">
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="intro" class="intro panel-card">
+            <h2>ヨガで、ココロとカラダを整える</h2>
+            <div class="intro-content">
+                <div class="text-block">
+                    <p>ヨガは、ポーズと独特の呼吸法、そして瞑想を組み合わせることで、心身の緊張をほぐし、本来の健やかさを取り戻すためのものです。</p>
+                    <p>「体が硬いから…」「運動が苦手だから…」と心配する必要はありません。競い合うものではないので、自分のペースで気持ちよく体を動かしましょう。</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="benefits" class="benefits">
+            <h2>ヨガがもたらす嬉しい効果</h2>
+            <div class="grid-container">
+                <div class="benefit-item panel-card">
+                    <span class="icon">🌸</span>
+                    <h3>リラックス効果</h3>
+                    <p>自律神経のバランスを整え、日々のストレスや緊張を優しく解き放ちます。</p>
+                </div>
+                <div class="benefit-item panel-card">
+                    <span class="icon">🌱</span>
+                    <h3>しなやかな体づくり</h3>
+                    <p>インナーマッスルが鍛えられ、姿勢の改善や血行促進、コリの解消に繋がります。</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="points" class="points panel-card">
+            <h2>はじめてでも安心！おすすめポイント</h2>
+            <ul class="point-list">
+                <li>
+                    <span class="badge">Point 1</span>
+                    <strong>負荷が少ないので誰でもできる</strong>
+                    <p>無理なポーズはしません。その日の体調に合わせて調整できます。</p>
+                </li>
+                <li>
+                    <span class="badge">Point 2</span>
+                    <strong>いつでもどこでも</strong>
+                    <p>寝る前のベッドの上や、仕事の合間のちょっとしたスペースでOK！</p>
+                </li>
+                <li>
+                    <span class="badge">Point 3</span>
+                    <strong>道具は不要</strong>
+                    <p>ヨガマットがなくても、バスタオルや畳の上で気軽に始められます。</p>
+                </li>
+                <li>
+                    <span class="badge">Point 4</span>
+                    <strong>とっても経済的</strong>
+                    <p>スタジオに通わなくても、自宅で今すぐ無料でスタートできます。</p>
+                </li>
+            </ul>
+        </section>
+
+        <section id="breathing" class="breathing">
+            <div class="breathing-content panel-card">
+                <h2>呼吸を意識する贅沢な時間</h2>
+                <p>忙しい毎日の中で、私たちはどうしても呼吸が浅くなりがちです。</p>
+                <p>ヨガの間だけは、ゆっくりと深い呼吸に意識を向けてみてください。鼻から吸って、鼻から細く長く吐き出す…。それだけで、脳に新鮮な酸素が行き渡り、心がすーっと穏やかになっていくのを感じられるはずです。</p>
+                <p class="highlight">自分を労わる「贅沢な時間」を、1日5分だけ作ってみませんか？</p>
+            </div>
+        </section>
+
+        <section id="poses" class="poses panel-card">
+            <h2>おすすめ簡単基本ポーズ</h2>
+            <p class="section-lead">まずはここから！初心者向けの優しいポーズです。</p>
+            
+            <div class="pose-grid">
+                
+                <div class="pose-card panel-card">
+                    <div class="img-wrapper">
+                        <img src="image_2.png" alt="キャットアンドカウ" class="pose-panel-img">
+                    </div>
+                    <div class="pose-info">
+                        <div class="pose-header">
+                            <span class="pose-num">01</span>
+                            <h3>キャットアンドカウ</h3>
+                        </div>
+                        <p>四つん這いになり、背中を丸めたり反らせたりします。自律神経を整え、腰痛予防にも効果的です。</p>
+                    </div>
+                </div>
+                
+                <div class="pose-card panel-card">
+                    <div class="img-wrapper">
+                        <img src="image_3.png" alt="チャイルドポーズ" class="pose-panel-img">
+                    </div>
+                    <div class="pose-info">
+                        <div class="pose-header">
+                            <span class="pose-num">02</span>
+                            <h3>チャイルドポーズ</h3>
+                        </div>
+                        <p>正座の姿勢から上半身を前に倒し、おでこを床につけます。心身を深くリラックスさせるお休みのポーズです。</p>
+                    </div>
+                </div>
+                
+                <div class="pose-card panel-card">
+                    <div class="img-wrapper">
+                        <img src="image_4.png" alt="木のポーズ" class="pose-panel-img">
+                    </div>
+                    <div class="pose-info">
+                        <div class="pose-header">
+                            <span class="pose-num">03</span>
+                            <h3>木のポーズ</h3>
+                        </div>
+                        <p>片足で立ち、もう片方の足を太ももに添えてバランスを取ります。集中力を高め、体幹を鍛えます。</p>
+                    </div>
+                </div>
+                
+                <div class="pose-card panel-card">
+                    <div class="img-wrapper">
+                        <img src="image_5.png" alt="ダウンドッグ" class="pose-panel-img">
+                    </div>
+                    <div class="pose-info">
+                        <div class="pose-header">
+                            <span class="pose-num">04</span>
+                            <h3>ダウンドッグ</h3>
+                        </div>
+                        <p>手足を床につき、お尻を高く持ち上げて「山」の形を作ります。全身のストレッチと疲労回復におすすめです。</p>
+                    </div>
+                </div>
+                
+                <div class="pose-card panel-card">
+                    <div class="img-wrapper">
+                        <img src="image_6.png" alt="シャヴァーサナ" class="pose-panel-img">
+                    </div>
+                    <div class="pose-info">
+                        <div class="pose-header">
+                            <span class="pose-num">05</span>
+                            <h3>シャヴァーサナ</h3>
+                        </div>
+                        <p>仰向けに寝転がり、全身の力を抜いて呼吸に集中します。最後の究極のリラクゼーションタイムです。</p>
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 やさしいヨガのすすめ. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,370 @@
+/* ==========================================================================
+   全体の設定（より洗練されたパステルカラーとスタイリッシュなフォント）
+   ========================================================================== */
+:root {
+    --primary-pastel-pink: #FFEDEC;
+    --primary-pastel-mint: #E0F2F1;
+    --primary-pastel-lavender: #F3E5F5;
+    --primary-pastel-peach: #FFF8E1;
+    --accent-gold: #D4AF37; /* アイリデッセントのアクセント */
+    --accent-teal: #4A6B53; /* 深みのあるパステルグリーン */
+    --accent-lavender: #7B1FA2;
+    --text-color: #5A534E;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Zen Maru Gothic', sans-serif; /* ベースフォント */
+    color: var(--text-color);
+    background-color: var(--primary-pastel-peach);
+    line-height: 1.8;
+    letter-spacing: 0.05em;
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+/* スタイリッシュな見出しフォント */
+h1, h2, h3 {
+    font-family: 'Noto Serif JP', serif;
+}
+
+h2 {
+    font-size: 1.8rem;
+    color: var(--accent-teal);
+    margin-bottom: 30px;
+    position: relative;
+    padding-bottom: 12px;
+    text-align: center;
+}
+
+h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(90deg, var(--accent-teal), #C8E6C9);
+    border-radius: 4px;
+}
+
+p {
+    margin-bottom: 18px;
+}
+
+/* 共通のスタイリッシュなパネルデザイン */
+.panel-card {
+    background-color: #FFFFFF;
+    border-radius: 25px;
+    padding: 40px;
+    margin-bottom: 50px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    border: 1px solid rgba(230, 210, 200, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+.panel-card::before {
+    content: '';
+    position: absolute;
+    top: -10px;
+    left: -10px;
+    width: 50px;
+    height: 50px;
+    background-color: rgba(255, 230, 230, 0.5);
+    border-radius: 50%;
+    z-index: 0;
+}
+
+/* ==========================================================================
+   各セクションのデザイン
+   ========================================================================== */
+
+/* ヘッダー */
+header {
+    background: linear-gradient(135deg, var(--primary-pastel-pink) 0%, var(--primary-pastel-mint) 100%);
+    text-align: center;
+    padding: 80px 20px 60px;
+    border-bottom-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+}
+
+header h1 {
+    font-size: 2.6rem;
+    color: #4A6B53;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 4px rgba(255,255,255,0.9);
+}
+
+header .subtitle {
+    font-size: 1.4rem;
+    color: #8E7C74;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+.header-illust-container {
+    max-width: 100%;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 20px;
+    border: 2px solid #FFFFFF;
+}
+
+.header-illust {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+/* イントロダクション */
+.intro {
+    background-color: #FFFFFF;
+}
+
+.intro-content {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    position: relative;
+    z-index: 1;
+}
+
+.intro-content .text-block {
+    flex: 1;
+    min-width: 280px;
+}
+
+/* ヨガの効果 */
+.benefits {
+    margin-bottom: 50px;
+    background-color: var(--primary-pastel-mint);
+    padding: 50px;
+    border-radius: 25px;
+}
+
+.benefits h2 {
+    color: #388E3C;
+}
+
+.benefits h2::after {
+    background: linear-gradient(90deg, #388E3C, #C8E6C9);
+}
+
+.grid-container {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.benefit-item {
+    flex: 1;
+    min-width: 300px;
+    background-color: #FFFFFF;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    border: 1px solid #C8E6C9;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.06);
+}
+
+.benefit-item .icon {
+    font-size: 3rem;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.benefit-item h3 {
+    color: #388E3C;
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+}
+
+/* おすすめポイント */
+.points {
+    background-color: #FFFFFF;
+}
+
+.point-list {
+    list-style: none;
+    position: relative;
+    z-index: 1;
+}
+
+.point-list li {
+    margin-bottom: 25px;
+    padding-left: 15px;
+    position: relative;
+    border-bottom: 1px dashed rgba(230, 210, 200, 0.4);
+    padding-bottom: 15px;
+}
+
+.point-list li:last-child {
+    margin-bottom: 0;
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.point-list .badge {
+    background-color: #FFFDE7;
+    color: #6D4C41;
+    font-size: 0.9rem;
+    font-weight: bold;
+    padding: 4px 12px;
+    border-radius: 25px;
+    display: inline-block;
+    margin-right: 15px;
+    vertical-align: middle;
+    border: 1px solid #FFFDE7;
+}
+
+.point-list strong {
+    font-size: 1.2rem;
+    color: #4E342E;
+    vertical-align: middle;
+}
+
+.point-list p {
+    margin-top: 8px;
+    margin-left: 110px;
+    color: #6D645E;
+    font-size: 1rem;
+}
+
+/* 呼吸のコラム */
+.breathing .panel-card {
+    background-color: var(--primary-pastel-pink);
+    border-radius: 35px 8px 35px 8px; /* スタイリッシュな角丸 */
+    border: 2px dashed #FFB7B2;
+}
+
+.breathing h2 {
+    color: #D32F2F;
+}
+
+.breathing h2::after {
+    background: linear-gradient(90deg, #D32F2F, #FFCDD2);
+}
+
+.breathing .highlight {
+    font-weight: bold;
+    color: #C2185B;
+    text-align: center;
+    margin-top: 25px;
+    margin-bottom: 0;
+    background-color: rgba(255,255,255,0.7);
+    padding: 15px;
+    border-radius: 12px;
+}
+
+/* おすすめポーズ */
+.poses {
+    background-color: #FFFFFF;
+}
+
+.poses h2 {
+    color: var(--accent-lavender);
+}
+
+.poses h2::after {
+    background: linear-gradient(90deg, var(--accent-lavender), #E1BEE7);
+}
+
+.poses .section-lead {
+    text-align: center;
+    margin-bottom: 35px;
+    color: #7A7069;
+}
+
+.pose-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.pose-card {
+    flex: 0 1 calc(50% - 10px);
+    max-width: calc(50% - 10px);
+    margin-bottom: 20px;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+    border: 1px solid rgba(123, 31, 162, 0.1);
+}
+
+.pose-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 10px 25px rgba(123, 31, 162, 0.15);
+}
+
+.pose-panel-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+/* フッター */
+footer {
+    background: linear-gradient(135deg, var(--primary-pastel-lavender) 0%, #FFFFFF 100%);
+    text-align: center;
+    padding: 40px 20px;
+    color: #7B1FA2;
+    font-size: 0.9rem;
+    margin-top: 70px;
+    border-top-left-radius: 40px;
+    border-top-right-radius: 40px;
+    border-top: 1px solid rgba(123, 31, 162, 0.1);
+}
+
+/* ==========================================================================
+   レスポンシブ対応（スマホ表示）
+   ========================================================================= */
+@media (max-width: 650px) {
+    header {
+        padding: 50px 15px;
+    }
+    header h1 {
+        font-size: 2rem;
+    }
+    header .subtitle {
+        font-size: 1.1rem;
+        margin-bottom: 30px;
+    }
+    .panel-card {
+        padding: 25px;
+        margin-bottom: 35px;
+    }
+    .benefits {
+        padding: 30px;
+    }
+    .point-list p {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+    .pose-card {
+        flex: 0 1 100%;
+        max-width: 100%;
+    }
+}
